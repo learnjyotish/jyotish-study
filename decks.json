@@ -1,0 +1,146 @@
+{
+  "_help": "Extra card decks for the Memory and Matching games. Glossary terms from every class are added automatically, so you only need this file for lists like 'sign and its lord'. Copy one block, change the name and pairs, and keep the commas between blocks.",
+  "decks": [
+    {
+      "id": "planet-element",
+      "name": "Planets and what they hold (Class 1)",
+      "left": "Planet",
+      "right": "Element / energy / dimension",
+      "pairs": [
+        ["Sūrya (Sun)", "Agni (fire), 1st"],
+        ["Candra (Moon)", "Jal (water), 2nd"],
+        ["Maṅgal (Mars)", "Pṛthvī (earth), 3rd"],
+        ["Budh (Mercury)", "Vāyu (air), 4th"],
+        ["Bṛhaspati (Jupiter)", "Ākāś (space), 5th"],
+        ["Śukra (Venus)", "Resources and desire, 6th energy"],
+        ["Śani (Saturn)", "Balance, 7th energy"],
+        ["Rāhu", "Store of karma, 8th dimension"],
+        ["Ketu", "Mukti (liberation), 9th dimension"]
+      ]
+    },
+    {
+      "id": "lagna-path",
+      "name": "Lagna planet and natural spiritual path (Class 2)",
+      "left": "Lagna planet",
+      "right": "Spiritual path",
+      "pairs": [
+        ["Sun", "Dhyān (meditation)"],
+        ["Moon", "Bhakti and bhāv (devotion and feeling)"],
+        ["Mars", "Physical effort: pilgrimage, service"],
+        ["Mercury", "Intellect: works out what it will give first"],
+        ["Jupiter", "Scriptures, satsang, religious rites"],
+        ["Venus", "Dān (charity) and donations"],
+        ["Saturn", "Sevā (selfless service)"]
+      ]
+    },
+    {
+      "id": "numbers-369",
+      "name": "The numbers 3, 6 and 9 (Class 2)",
+      "left": "Number",
+      "right": "Meaning",
+      "pairs": [
+        ["3", "Nirmāṇ (creation)"],
+        ["6", "Vistār (expansion)"],
+        ["9", "Pūrṇatā (completion)"],
+        ["1-2-4-8-7-5", "The closed loop of the physical world"],
+        ["0", "Śūnya, which holds all nine energies"]
+      ]
+    },
+    {
+      "id": "time-units",
+      "name": "Units of time (Class 3)",
+      "left": "Unit",
+      "right": "Value",
+      "pairs": [
+        ["Truṭi", "1/3,240,000 of a second"],
+        ["Reṇu", "60 truṭi = 1/54,000 s"],
+        ["Lav", "60 reṇu = 1/900 s"],
+        ["Likṣak", "60 lav = 1/15 s"],
+        ["Prāṇ", "4 seconds (10 vipal)"],
+        ["Pal", "24 seconds (6 prāṇ)"],
+        ["Ghaṭī", "24 minutes (60 pal)"],
+        ["Ahorātra", "24 hours (60 ghaṭī)"]
+      ]
+    },
+    {
+      "id": "directions",
+      "name": "The ten directions (Class 4)",
+      "left": "Direction",
+      "right": "Meaning",
+      "pairs": [
+        ["Ūrdhva", "Up"],
+        ["Īśān", "North-east"],
+        ["Pūrva", "East"],
+        ["Āgney", "South-east"],
+        ["Dakṣiṇ", "South"],
+        ["Nairṛty", "South-west"],
+        ["Paścim", "West"],
+        ["Vāyavy", "North-west"],
+        ["Uttar", "North"],
+        ["Adho", "Down"]
+      ]
+    },
+    {
+      "id": "rashi-english",
+      "name": "Rāśi and English name (Class 4)",
+      "left": "Rāśi",
+      "right": "English",
+      "pairs": [
+        ["Meṣ", "Aries"], ["Vṛṣabh", "Taurus"], ["Mithun", "Gemini"], ["Kark", "Cancer"],
+        ["Siṃh", "Leo"], ["Kanyā", "Virgo"], ["Tulā", "Libra"], ["Vṛścik", "Scorpio"],
+        ["Dhanu", "Sagittarius"], ["Makar", "Capricorn"], ["Kumbh", "Aquarius"], ["Mīn", "Pisces"]
+      ]
+    },
+    {
+      "id": "rashi-degrees",
+      "name": "Rāśi and degrees (Class 4)",
+      "left": "Rāśi",
+      "right": "Degrees",
+      "pairs": [
+        ["Meṣ", "0° – 30°"], ["Vṛṣabh", "30° – 60°"], ["Mithun", "60° – 90°"], ["Kark", "90° – 120°"],
+        ["Siṃh", "120° – 150°"], ["Kanyā", "150° – 180°"], ["Tulā", "180° – 210°"], ["Vṛścik", "210° – 240°"],
+        ["Dhanu", "240° – 270°"], ["Makar", "270° – 300°"], ["Kumbh", "300° – 330°"], ["Mīn", "330° – 360°"]
+      ]
+    },
+    {
+      "id": "rashi-lord",
+      "name": "Rāśi and its lord (Class 5)",
+      "left": "Rāśi",
+      "right": "Lord",
+      "pairs": [
+        ["Meṣ (Aries)", "Mars"], ["Vṛṣabh (Taurus)", "Venus"], ["Mithun (Gemini)", "Mercury"],
+        ["Kark (Cancer)", "Moon"], ["Siṃh (Leo)", "Sun"], ["Kanyā (Virgo)", "Mercury"],
+        ["Tulā (Libra)", "Venus"], ["Vṛścik (Scorpio)", "Mars"], ["Dhanu (Sagittarius)", "Jupiter"],
+        ["Makar (Capricorn)", "Saturn"], ["Kumbh (Aquarius)", "Saturn"], ["Mīn (Pisces)", "Jupiter"]
+      ]
+    },
+    {
+      "id": "nakshatra-lord",
+      "name": "Nakṣatra and its lord (Class 5)",
+      "left": "Nakṣatra",
+      "right": "Lord",
+      "pairs": [
+        ["Aśvinī", "Ketu"], ["Bharaṇī", "Venus"], ["Kṛttikā", "Sun"], ["Rohiṇī", "Moon"], ["Mṛgaśirā", "Mars"],
+        ["Ārdrā", "Rāhu"], ["Punarvasu", "Jupiter"], ["Puṣya", "Saturn"], ["Āśleṣā", "Mercury"],
+        ["Maghā", "Ketu"], ["Pūrva Phālgunī", "Venus"], ["Uttara Phālgunī", "Sun"], ["Hasta", "Moon"], ["Citrā", "Mars"],
+        ["Svātī", "Rāhu"], ["Viśākhā", "Jupiter"], ["Anurādhā", "Saturn"], ["Jyeṣṭhā", "Mercury"],
+        ["Mūl", "Ketu"], ["Pūrvāṣāḍhā", "Venus"], ["Uttarāṣāḍhā", "Sun"], ["Śravaṇ", "Moon"], ["Dhaniṣṭhā", "Mars"],
+        ["Śatabhiṣā", "Rāhu"], ["Pūrva Bhādrapadā", "Jupiter"], ["Uttara Bhādrapadā", "Saturn"], ["Revatī", "Mercury"]
+      ]
+    },
+    {
+      "id": "nakshatra-order",
+      "name": "Nakṣatra and its number (Class 4)",
+      "left": "Nakṣatra",
+      "right": "Number",
+      "pairs": [
+        ["Aśvinī", "1"], ["Bharaṇī", "2"], ["Kṛttikā", "3"], ["Rohiṇī", "4"], ["Mṛgaśirā", "5"],
+        ["Ārdrā", "6"], ["Punarvasu", "7"], ["Puṣya", "8"], ["Āśleṣā", "9"],
+        ["Maghā", "10"], ["Pūrva Phālgunī", "11"], ["Uttara Phālgunī", "12"], ["Hasta", "13"], ["Citrā", "14"],
+        ["Svātī", "15"], ["Viśākhā", "16"], ["Anurādhā", "17"], ["Jyeṣṭhā", "18"],
+        ["Mūl", "19"], ["Pūrvāṣāḍhā", "20"], ["Uttarāṣāḍhā", "21"], ["Śravaṇ", "22"], ["Dhaniṣṭhā", "23"],
+        ["Śatabhiṣā", "24"], ["Pūrva Bhādrapadā", "25"], ["Uttara Bhādrapadā", "26"], ["Revatī", "27"]
+      ]
+    }
+  ]
+}
