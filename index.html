@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jyotish Study</title>
+  <meta name="description" content="My Jyotish class notes and study games">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='30' fill='%23d9822b'/><g stroke='%23d9822b' stroke-width='6'><line x1='50' y1='4' x2='50' y2='14'/><line x1='50' y1='86' x2='50' y2='96'/><line x1='4' y1='50' x2='14' y2='50'/><line x1='86' y1='50' x2='96' y2='50'/></g></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="sun" aria-hidden="true"></span>Jyotish Study</a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="#/notes" data-nav="notes">Notes</a>
+      <a href="#/games" data-nav="games">Games</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <p class="loading">Loading your notes…</p>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close picture">×</button>
+    <img alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/marked.umd.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
