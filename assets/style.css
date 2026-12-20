@@ -223,3 +223,57 @@ input:focus, textarea:focus, select:focus { outline: 2px solid var(--saffron); o
   .brand { font-size: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Signs & lords */
+.tabs { display: flex; gap: 6px; margin: 0 0 16px; }
+.tabs a { padding: 8px 16px; border-radius: 999px; text-decoration: none; color: var(--indigo); border: 1px solid var(--indigo); font-weight: 600; }
+.tabs a.on { background: var(--indigo); color: #fff; }
+.deva { font-family: "Noto Sans Devanagari", "Mangal", "Kohinoor Devanagari", var(--sans); font-size: 1.12em; }
+.roman { display: block; font-size: .78em; color: var(--muted); font-style: italic; }
+.signs-table { width: 100%; border-collapse: collapse; }
+.signs-table th, .signs-table td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.signs-table th { background: var(--indigo-soft); font-size: .85rem; }
+.signs-table td.sym { font-size: 1.4rem; color: var(--saffron); }
+.signs-table td { cursor: default; }
+.signs-table.hide-en td.c-en .cell, .signs-table.hide-hi td.c-hi .cell, .signs-table.hide-lord td.c-lord .cell { visibility: hidden; }
+.signs-table.hide-en td.c-en, .signs-table.hide-hi td.c-hi, .signs-table.hide-lord td.c-lord { background: repeating-linear-gradient(45deg, #f3eee5 0 8px, #ece5d8 8px 16px); cursor: pointer; }
+.signs-table td.peek .cell { visibility: visible !important; }
+.quiz { max-width: 760px; }
+.qbig { font-size: 1.9rem; font-weight: 700; margin: 8px 0 18px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.qbig .roman { font-size: .5em; font-weight: 500; }
+.qsym { font-size: 2.4rem; color: var(--saffron); }
+.opts { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+.opts-12 { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.opt { padding: 12px 14px; border-radius: 10px; border: 2px solid var(--line); background: var(--paper); cursor: pointer; text-align: left; font-weight: 600; }
+.opt:hover { border-color: var(--saffron); }
+.opt.selected { border-color: var(--indigo); background: var(--indigo-soft); }
+.opt.right { border-color: var(--good); background: var(--good-soft); }
+.opt.wrongpick { border-color: var(--bad); background: var(--bad-soft); }
+.mastery { display: flex; gap: 6px; flex-wrap: wrap; margin: -4px 0 14px; }
+.mdot { width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1.05rem; border: 2px solid var(--line); background: var(--paper); color: var(--muted); }
+.mdot.lvl1 { border-color: #e9c48f; color: var(--saffron); }
+.mdot.lvl2 { border-color: var(--saffron); background: var(--saffron-soft); color: var(--saffron); }
+.mdot.lvl3 { border-color: var(--good); background: var(--good-soft); color: var(--good); }
+.feedback .roman, .signs-inline .roman { display: inline; font-size: .9em; }
+.feedback .roman::before { content: " ("; }
+.feedback .roman::after { content: ")"; }
+
+/* Nakṣatra */
+.nak-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.nakwheel { width: 100%; height: auto; display: block; }
+.nakwheel .seg { cursor: pointer; transition: filter .12s; }
+.nakwheel .seg:hover, .nakwheel .seg.on { filter: brightness(.88) saturate(1.4); }
+.nakwheel .nlabel { font-size: 9px; font-weight: 600; fill: #3a2f4a; }
+.nakwheel .slabel { font-size: 11px; font-weight: 700; fill: var(--indigo); }
+.nakwheel .ssym { font-size: 15px; fill: var(--saffron); }
+.nakwheel .clabel { font-size: 17px; font-weight: 700; fill: var(--ink); }
+.nakwheel .csub { font-size: 11px; fill: var(--muted); }
+.gtag { color: #a52a1f; font-weight: 600; font-size: .88rem; }
+.nak-table tr.isg td { background: #fdeceb !important; }
+.nak-table tr.grow td { background: #c0392b !important; color: #fff; font-weight: 700; font-size: .8rem; letter-spacing: .04em; padding: 5px 14px; text-transform: uppercase; }
+.nak-table tr[data-n] { cursor: pointer; }
+.nak-table.hide-name td.c-name .cell, .nak-table.hide-deg td.c-deg .cell, .nak-table.hide-sign td.c-sign .cell { visibility: hidden; }
+.nak-table.hide-name td.c-name, .nak-table.hide-deg td.c-deg, .nak-table.hide-sign td.c-sign { background: repeating-linear-gradient(45deg, #f3eee5 0 8px, #ece5d8 8px 16px); }
+.mdot.small { width: 28px; height: 28px; font-size: .78rem; font-weight: 700; }
+.mdot.g { box-shadow: inset 0 -3px 0 #c0392b; }
+@media (max-width: 860px) { .nak-layout { grid-template-columns: 1fr; } }

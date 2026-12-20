@@ -1,0 +1,26 @@
+{
+  "_help": "Data for the Signs & Lords game. Each sign has its English name, its Hindi name in Devanagari and in Roman letters, its symbol, and its lord. Lords are listed once below with their English and Hindi names.",
+  "lords": {
+    "Sun":     { "english": "Sun",     "hindi": "सूर्य",     "roman": "Sūrya" },
+    "Moon":    { "english": "Moon",    "hindi": "चंद्र",     "roman": "Candra" },
+    "Mars":    { "english": "Mars",    "hindi": "मंगल",     "roman": "Maṅgal" },
+    "Mercury": { "english": "Mercury", "hindi": "बुध",      "roman": "Budh" },
+    "Jupiter": { "english": "Jupiter", "hindi": "बृहस्पति",  "roman": "Bṛhaspati (Guru)" },
+    "Venus":   { "english": "Venus",   "hindi": "शुक्र",     "roman": "Śukra" },
+    "Saturn":  { "english": "Saturn",  "hindi": "शनि",      "roman": "Śani" }
+  },
+  "signs": [
+    { "n": 1,  "english": "Aries",       "hindi": "मेष",    "roman": "Meṣ",    "symbol": "♈", "lord": "Mars" },
+    { "n": 2,  "english": "Taurus",      "hindi": "वृषभ",   "roman": "Vṛṣabh", "symbol": "♉", "lord": "Venus" },
+    { "n": 3,  "english": "Gemini",      "hindi": "मिथुन",  "roman": "Mithun", "symbol": "♊", "lord": "Mercury" },
+    { "n": 4,  "english": "Cancer",      "hindi": "कर्क",   "roman": "Kark",   "symbol": "♋", "lord": "Moon" },
+    { "n": 5,  "english": "Leo",         "hindi": "सिंह",   "roman": "Siṃh",   "symbol": "♌", "lord": "Sun" },
+    { "n": 6,  "english": "Virgo",       "hindi": "कन्या",  "roman": "Kanyā",  "symbol": "♍", "lord": "Mercury" },
+    { "n": 7,  "english": "Libra",       "hindi": "तुला",   "roman": "Tulā",   "symbol": "♎", "lord": "Venus" },
+    { "n": 8,  "english": "Scorpio",     "hindi": "वृश्चिक", "roman": "Vṛścik", "symbol": "♏", "lord": "Mars" },
+    { "n": 9,  "english": "Sagittarius", "hindi": "धनु",    "roman": "Dhanu",  "symbol": "♐", "lord": "Jupiter" },
+    { "n": 10, "english": "Capricorn",   "hindi": "मकर",   "roman": "Makar",  "symbol": "♑", "lord": "Saturn" },
+    { "n": 11, "english": "Aquarius",    "hindi": "कुंभ",   "roman": "Kumbh",  "symbol": "♒", "lord": "Saturn" },
+    { "n": 12, "english": "Pisces",      "hindi": "मीन",    "roman": "Mīn",    "symbol": "♓", "lord": "Jupiter" }
+  ]
+}

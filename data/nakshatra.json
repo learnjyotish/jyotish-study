@@ -1,0 +1,37 @@
+{
+  "_help": "Data for the Nakṣatra game, in order from 0° in the east. Each nakṣatra spans 13°20′ and has 4 charan of 3°20′, so the degrees and signs are worked out by the website. 'lord' must match a lord name in rashi.json. The gaṇḍānt points are at 0°, 120° and 240°.",
+  "gandanta": [
+    { "at": 0,   "before": "Revatī",  "after": "Aśvinī", "signs": "Mīn (Pisces) → Meṣ (Aries)" },
+    { "at": 120, "before": "Āśleṣā",  "after": "Maghā",  "signs": "Kark (Cancer) → Siṃh (Leo)" },
+    { "at": 240, "before": "Jyeṣṭhā", "after": "Mūl",    "signs": "Vṛścik (Scorpio) → Dhanu (Sagittarius)" }
+  ],
+  "nakshatra": [
+    { "n": 1,  "name": "Aśvinī",           "hindi": "अश्विनी",        "lord": "Ketu" },
+    { "n": 2,  "name": "Bharaṇī",          "hindi": "भरणी",          "lord": "Venus" },
+    { "n": 3,  "name": "Kṛttikā",          "hindi": "कृत्तिका",        "lord": "Sun" },
+    { "n": 4,  "name": "Rohiṇī",           "hindi": "रोहिणी",         "lord": "Moon" },
+    { "n": 5,  "name": "Mṛgaśirā",         "hindi": "मृगशिरा",        "lord": "Mars" },
+    { "n": 6,  "name": "Ārdrā",            "hindi": "आर्द्रा",          "lord": "Rāhu" },
+    { "n": 7,  "name": "Punarvasu",        "hindi": "पुनर्वसु",        "lord": "Jupiter" },
+    { "n": 8,  "name": "Puṣya",            "hindi": "पुष्य",          "lord": "Saturn" },
+    { "n": 9,  "name": "Āśleṣā",           "hindi": "आश्लेषा",        "lord": "Mercury" },
+    { "n": 10, "name": "Maghā",            "hindi": "मघा",           "lord": "Ketu" },
+    { "n": 11, "name": "Pūrva Phālgunī",   "hindi": "पूर्वा फाल्गुनी",   "lord": "Venus" },
+    { "n": 12, "name": "Uttara Phālgunī",  "hindi": "उत्तरा फाल्गुनी",  "lord": "Sun" },
+    { "n": 13, "name": "Hasta",            "hindi": "हस्त",           "lord": "Moon" },
+    { "n": 14, "name": "Citrā",            "hindi": "चित्रा",          "lord": "Mars" },
+    { "n": 15, "name": "Svātī",            "hindi": "स्वाति",          "lord": "Rāhu" },
+    { "n": 16, "name": "Viśākhā",          "hindi": "विशाखा",         "lord": "Jupiter" },
+    { "n": 17, "name": "Anurādhā",         "hindi": "अनुराधा",        "lord": "Saturn" },
+    { "n": 18, "name": "Jyeṣṭhā",          "hindi": "ज्येष्ठा",         "lord": "Mercury" },
+    { "n": 19, "name": "Mūl",              "hindi": "मूल",           "lord": "Ketu" },
+    { "n": 20, "name": "Pūrvāṣāḍhā",       "hindi": "पूर्वाषाढ़ा",       "lord": "Venus" },
+    { "n": 21, "name": "Uttarāṣāḍhā",      "hindi": "उत्तराषाढ़ा",      "lord": "Sun" },
+    { "n": 22, "name": "Śravaṇ",           "hindi": "श्रवण",          "lord": "Moon" },
+    { "n": 23, "name": "Dhaniṣṭhā",        "hindi": "धनिष्ठा",        "lord": "Mars" },
+    { "n": 24, "name": "Śatabhiṣā",        "hindi": "शतभिषा",        "lord": "Rāhu" },
+    { "n": 25, "name": "Pūrva Bhādrapadā", "hindi": "पूर्वा भाद्रपद",   "lord": "Jupiter" },
+    { "n": 26, "name": "Uttara Bhādrapadā","hindi": "उत्तरा भाद्रपद",  "lord": "Saturn" },
+    { "n": 27, "name": "Revatī",           "hindi": "रेवती",          "lord": "Mercury" }
+  ]
+}

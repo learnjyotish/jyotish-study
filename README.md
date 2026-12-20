@@ -3,7 +3,7 @@
 My Jyotish class notes and study games, as a website.
 
 - **Notes**: one page per class, with the teacher's pictures placed in the notes, a list of sections, and search across all classes.
-- **Games**: Memory, Match the terms, and Make a category (pick terms, explain how they connect, and get it checked).
+- **Games**: Signs & lords (English and Hindi), The 27 nakṣatra (order, signs, charan, degrees, gaṇḍānt), Memory, Match the terms, and Make a category (pick terms, explain how they connect, and get it checked).
 
 The games take their cards from the **Glossary** table at the end of each class, so every new class adds new cards without any extra work.
 
@@ -16,6 +16,8 @@ The games take their cards from the **Glossary** table at the end of each class,
 | `notes/classes.json` | The list of classes, in order |
 | `notes/class-01.md` … | One file of notes per class |
 | `notes/images/class-01/` … | The pictures for each class |
+| `data/rashi.json` | The 12 signs and their lords in English and Hindi, for the Signs & lords game |
+| `data/nakshatra.json` | The 27 nakṣatra in order with Hindi names and lords, for the Nakṣatra game (degrees, signs and charan are worked out automatically) |
 | `data/decks.json` | Extra card sets for the games (signs and lords, nakṣatra and lords, and so on) |
 | `.nojekyll` | An empty file that tells GitHub Pages to show the files as they are. Keep it |
 
